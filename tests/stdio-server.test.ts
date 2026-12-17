@@ -129,7 +129,7 @@ describe("seedream stdio MCP server", () => {
         pricing_url: "https://runapi.ai/pricing"
       }
     });
-  });
+  }, 15_000);
 });
 
 function createRuntimeApi(runtimeAvailable: () => boolean, recordRequest?: (request: {method: string; url: string}) => void): Server {

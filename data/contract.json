@@ -178,9 +178,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -242,9 +239,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -302,9 +296,6 @@
               "transparent"
             ],
             "description": "Keep the transparent background of the source image. Requires exactly one PNG source image with an alpha channel and output_format png."
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "callback_url": {
             "type": "string"
@@ -376,11 +367,6 @@
             "default": "2k",
             "description": "Output resolution."
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "default": false,
-            "description": "Enable the image safety checker."
-          },
           "callback_url": {
             "type": "string",
             "description": "Webhook URL for asynchronous task updates."
@@ -444,9 +430,6 @@
             "type": "integer",
             "max": 1000000
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -506,9 +489,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -564,9 +544,6 @@
           "seed": {
             "type": "integer"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -611,9 +588,6 @@
               "jpeg"
             ],
             "default": "png"
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "callback_url": {
             "type": "string"
@@ -677,11 +651,6 @@
             "default": "2k",
             "description": "Output resolution."
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "default": false,
-            "description": "Enable the image safety checker."
-          },
           "callback_url": {
             "type": "string",
             "description": "Webhook URL for asynchronous task updates."
@@ -738,9 +707,6 @@
           "seed": {
             "type": "integer",
             "max": 1000000
-          },
-          "enable_safety_checker": {
-            "type": "boolean"
           },
           "callback_url": {
             "type": "string"

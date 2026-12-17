@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.4.1](https://github.com/runapi-ai/seedream-mcp/releases/tag/v0.4.1) - 2026-12-17
+
+### Removed
+- Remove the retired enable_safety_checker option from the embedded MCP contract.
+  Migration: Omit enable_safety_checker from requests; the API silently ignores it for existing callers.
+
+
 ## [v0.4.0](https://github.com/runapi-ai/seedream-mcp/releases/tag/v0.4.0) - 2026-11-30
 
 ### Added
